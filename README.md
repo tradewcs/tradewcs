@@ -4,14 +4,14 @@
 
 ---
 
-## 🚀 About Me
+## About Me
 Passionate Python developer with expertise in building scalable web applications using modern frameworks. I focus on clean code, best practices, and delivering robust solutions.
 
-## 💻 Tech Stack
+## <span style="color:#22c55e">0</span><span style="color:#16a34a">1</span><span style="color:#22c55e">0</span><span style="color:#16a34a">1</span><span style="color:#22c55e">0</span><span style="color:#16a34a">0</span> Tech Stack <span style="color:#22c55e">1</span><span style="color:#16a34a">1</span><span style="color:#22c55e">1</span><span style="color:#16a34a">0</span><span style="color:#22c55e">0</span><span style="color:#16a34a">1</span>
 - **Languages**: Python
 - **Frameworks**: FastAPI, Django, Django REST Framework (DRF)
 - **Databases**: PostgreSQL, MySQL, SQLite
-- **Tools**: Git, Docker, REST APIs
+- **Tools**: Linux, Git, Docker, REST APIs
 
 ## 📌 What I Do
 - Build high-performance REST APIs with FastAPI
