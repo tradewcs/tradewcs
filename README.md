@@ -6,7 +6,7 @@
 
 ## 🎮 About Me
 Passionate Python developer with expertise in building scalable web applications using modern frameworks. I focus on clean code, best practices, and delivering robust solutions.
-Enjoy playing chess and solve rubix cube)
+Enjoy playing chess and solving rubix cube)
 
 ## Tech Stack 
 - **Languages**: Python
