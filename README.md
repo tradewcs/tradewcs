@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hey, I'm Michael 👋
 
-<!--
-**tradewcs/tradewcs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Python Developer** | FastAPI | Django | DRF
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+Passionate Python developer with expertise in building scalable web applications using modern frameworks. I focus on clean code, best practices, and delivering robust solutions.
+
+## 💻 Tech Stack
+- **Languages**: Python
+- **Frameworks**: FastAPI, Django, Django REST Framework (DRF)
+- **Databases**: PostgreSQL, MySQL, SQLite
+- **Tools**: Git, Docker, REST APIs
+
+## 📌 What I Do
+- Build high-performance REST APIs with FastAPI
+- Develop full-stack applications with Django
+- Create scalable backend solutions
+- Write clean, maintainable Python code
+
+## 📫 Connect With Me
+- **LinkedIn**: [linkedin.com/in/tradewcs](https://linkedin.com/in/tradewcs)
+- **Email**: your.email@example.com
+
+---
+
+*Open to Python Developer opportunities*
