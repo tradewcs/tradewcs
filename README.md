@@ -22,7 +22,7 @@ Enjoy playing chess and solve rubix cube)
 
 ## 🌎 Connect With Me
 - **LinkedIn**: [linkedin.com/in/tradewcs](https://linkedin.com/in/tradewcs)
-- **Email**: your.email@example.com
+- **Email**: tradewcs@gmail.com
 
 ---
 
