@@ -1,4 +1,4 @@
-# Hey, I'm Michael 👋
+# Hey, Michael here ✌️
 
 **Python Developer** | FastAPI | Django | DRF
 
