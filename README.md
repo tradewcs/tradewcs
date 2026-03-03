@@ -1,4 +1,4 @@
-# Hey, Michael here ✌️
+# Hey, Michael here ✌️ <small>(A.K.A. tradewcs)</small>
 
 **Python Developer** | FastAPI | Django | DRF
 
