@@ -11,7 +11,7 @@ Enjoy playing chess and solving rubix cube)
 ## Tech Stack 
 - **Languages**: Python
 - **Frameworks**: FastAPI, Django, Django REST Framework (DRF)
-- **Databases**: PostgreSQL, MySQL, SQLite
+- **Databases**: PostgreSQL, MySQL, SQLite, Redis, MongoDB
 - **Tools**: Linux, Git, Docker, REST APIs
 
 ## 🌚 What I Do
